@@ -1,0 +1,14 @@
+C:\Users\Administrador\source\repos\AtividadeMatrizesVetores06\bin\Debug\net8.0\AtividadeMatrizesVetores06.exe
+C:\Users\Administrador\source\repos\AtividadeMatrizesVetores06\bin\Debug\net8.0\AtividadeMatrizesVetores06.deps.json
+C:\Users\Administrador\source\repos\AtividadeMatrizesVetores06\bin\Debug\net8.0\AtividadeMatrizesVetores06.runtimeconfig.json
+C:\Users\Administrador\source\repos\AtividadeMatrizesVetores06\bin\Debug\net8.0\AtividadeMatrizesVetores06.dll
+C:\Users\Administrador\source\repos\AtividadeMatrizesVetores06\bin\Debug\net8.0\AtividadeMatrizesVetores06.pdb
+C:\Users\Administrador\source\repos\AtividadeMatrizesVetores06\obj\Debug\net8.0\AtividadeMatrizesVetores06.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrador\source\repos\AtividadeMatrizesVetores06\obj\Debug\net8.0\AtividadeMatrizesVetores06.AssemblyInfoInputs.cache
+C:\Users\Administrador\source\repos\AtividadeMatrizesVetores06\obj\Debug\net8.0\AtividadeMatrizesVetores06.AssemblyInfo.cs
+C:\Users\Administrador\source\repos\AtividadeMatrizesVetores06\obj\Debug\net8.0\AtividadeMatrizesVetores06.csproj.CoreCompileInputs.cache
+C:\Users\Administrador\source\repos\AtividadeMatrizesVetores06\obj\Debug\net8.0\AtividadeMatrizesVetores06.dll
+C:\Users\Administrador\source\repos\AtividadeMatrizesVetores06\obj\Debug\net8.0\refint\AtividadeMatrizesVetores06.dll
+C:\Users\Administrador\source\repos\AtividadeMatrizesVetores06\obj\Debug\net8.0\AtividadeMatrizesVetores06.pdb
+C:\Users\Administrador\source\repos\AtividadeMatrizesVetores06\obj\Debug\net8.0\AtividadeMatrizesVetores06.genruntimeconfig.cache
+C:\Users\Administrador\source\repos\AtividadeMatrizesVetores06\obj\Debug\net8.0\ref\AtividadeMatrizesVetores06.dll
