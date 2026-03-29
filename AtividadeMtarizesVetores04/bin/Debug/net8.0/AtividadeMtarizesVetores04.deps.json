@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "AtividadeMtarizesVetores04/1.0.0": {
+        "runtime": {
+          "AtividadeMtarizesVetores04.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AtividadeMtarizesVetores04/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
